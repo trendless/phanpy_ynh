@@ -9,7 +9,7 @@ description.en = "Minimalistic opinionated Fediverse ⁂ web client"
 description.fr = "Client Fediverse ⁂ minimaliste et original"
 description.es = "Cliente para el Fediverso ⁂ minimalista y original"
 
-version = "2026.12.22~ynh1"
+version = "2026.12.24~ynh1"
 
 maintainers = ["xmgz", "trendless"]
 
@@ -116,8 +116,8 @@ arbitrary-limitations.en = "(Optional) In-line translations feature depends on 3
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://github.com/cheeaun/phanpy/archive/c257fe55e4a316fe3b64427cafdb072965f0f782.tar.gz"
-        sha256 = "14858ab8c912633e6069f915c50348f40b83bf371c30a70d4decde70b296f781"
+        url = "https://github.com/cheeaun/phanpy/archive/143e1e2a8aff118ab00f34e4b660e51e152dee08.tar.gz"
+        sha256 = "481669aeef334ad171440f657d800796aad6398024691f77ac4ba1e8cdf0e4cf"
         autoupdate.strategy = "latest_github_commit"
         #autoupdate.version_regex = "^(.*)\\..*$"
 
